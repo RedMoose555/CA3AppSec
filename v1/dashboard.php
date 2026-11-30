@@ -27,6 +27,7 @@ include 'includes/header.php';
 ?>
 <section class="dashboard-shell">
     <div class="dashboard-heading"><div><p class="eyebrow"><?= strtoupper(e($role)) ?> WORKSPACE</p><h1>Hello, <?= e(explode(' ', $user['name'])[0]) ?>.</h1><p class="muted">Here is what is happening in your studio today.</p></div>
+        <a class="btn btn-dark" href="change-password.php">Change password</a>
         <?php if ($role === 'client'): ?><a class="btn btn-dark" href="request.php">＋ New design request</a><?php elseif ($role === 'admin'): ?><a class="btn btn-dark" href="admin/project-form.php">＋ Add project</a><?php endif; ?>
     </div>
     <div class="stats-grid"><?php foreach ($stats as $stat): ?><div class="stat-card"><span><?= e($stat[0]) ?></span><strong><?= (int)$stat[1] ?></strong></div><?php endforeach; ?></div>
